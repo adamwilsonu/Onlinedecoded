@@ -156,6 +156,7 @@ Start with the [complete SEO guide](https://onlinedecoded.com/complete-seo-guide
 | Build links | [How to build quality backlinks](https://onlinedecoded.com/how-to-build-quality-backlinks/), [Free backlink checker tools](https://onlinedecoded.com/free-backlinks-checker-tools/) |
 | Fix broken links | [Free broken link checker sites](https://onlinedecoded.com/top-free-broken-link-checker-sites/) |
 | Grow authority | [How to increase domain authority](https://onlinedecoded.com/increase-domain-authority-of-a-website/) |
+| Get cited by AI search | [GEO for bloggers](https://onlinedecoded.com/geo-for-bloggers/) |
 
 ## 9. Promotion and social media
 
